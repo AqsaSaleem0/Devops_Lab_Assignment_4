@@ -1,0 +1,31 @@
+# Node modules (if you ever use npm)
+node_modules/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Docker
+docker-compose.override.yml
+*.env
+
+# Build output (if any)
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Ignore system files
+*.DS_Store
+
+# Optional: Ignore IDE files
+*.idea/
